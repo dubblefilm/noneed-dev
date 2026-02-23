@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>noneed.dev — Apps that you may, or may not, need</title>
+  <meta name="description" content="A collection of apps by Adam that you may, or may not, need. Cashflow, Dubblelab Game, Timetone, Supplement Tracker, Flight Tracker.">
+  <meta property="og:title" content="noneed.dev">
+  <meta property="og:description" content="Apps that you may, or may not, need.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://noneed.dev">
+  <link rel="icon" type="image/png" href="assets/logo.png">
+  <link rel="apple-touch-icon" href="assets/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Hero -->
+  <header class="hero">
+    <div class="logo-container">
+      <!-- Rotating text ring -->
+      <svg viewBox="0 0 300 300" width="300" height="300" class="rotating-svg">
+        <defs>
+          <path id="circlePath"
+            d="M150,150
+               m-95,0
+               a95,95 0 1,1 190,0
+               a95,95 0 1,1 -190,0" />
+        </defs>
+        <g class="rotating-text">
+          <text>
+            <textPath href="#circlePath" startOffset="50%" text-anchor="middle">
+              Apps that you may, or may not, need
+            </textPath>
+          </text>
+        </g>
+      </svg>
+      <!-- Watering can PNG centered -->
+      <img src="assets/logo.png" alt="noneed.dev — two-headed watering can" class="logo-img">
+    </div>
+  </header>
+
+  <!-- App Grid -->
+  <main class="apps">
+    <div class="app-grid">
+
+      <a href="https://cashflow.noneed.dev/" class="app-card" data-app="cashflow">
+        <img class="app-icon" src="assets/icons/cashflow.png" alt="track the cash">
+        <h2 class="app-name">track the cash</h2>
+        <p class="app-desc">Keep tabs on where your money wanders off to.</p>
+        <span class="app-link">Open app →</span>
+      </a>
+
+      <a href="https://arcade.dubblelab.com/" class="app-card" data-app="dubblelab">
+        <img class="app-icon" src="assets/icons/dubblelab.png" alt="dubblelab Game">
+        <h2 class="app-name">dubblelab Game</h2>
+        <p class="app-desc">Sort the films in the correct processors!</p>
+        <span class="app-link">Open app →</span>
+      </a>
+
+      <a href="https://timetone.noneed.dev/" class="app-card" data-app="timetone">
+        <img class="app-icon" src="assets/icons/timetone.svg" alt="Timetone">
+        <h2 class="app-name">Timetone</h2>
+        <p class="app-desc">Turn time into color for inspiration.</p>
+        <span class="app-link">Open app →</span>
+      </a>
+
+      <a href="https://meds.noneed.dev/" class="app-card" data-app="supplement">
+        <span class="app-icon app-icon-emoji">💊</span>
+        <h2 class="app-name">Supplement Tracker</h2>
+        <p class="app-desc">Because remembering to take things is harder than it sounds.</p>
+        <span class="app-link">Open app →</span>
+      </a>
+
+      <a href="https://track.noneed.dev/" class="app-card" data-app="flight">
+        <img class="app-icon" src="assets/icons/flight.svg" alt="Flight Tracker">
+        <h2 class="app-name">Flight Tracker</h2>
+        <p class="app-desc">Watch tiny planes crawl across a map. Surprisingly soothing.</p>
+        <span class="app-link">Open app →</span>
+      </a>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <p class="footer-tagline">Made with things that may, or may not, be useful.</p>
+    <p><a href="https://github.com/adamscott">GitHub</a></p>
+  </footer>
+
+</body>
+</html>
